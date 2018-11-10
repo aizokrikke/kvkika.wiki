@@ -1,0 +1,1 @@
+Kinderen voor KiKa - De Berg Op is een project om geld in te zamelen voor KiKa, een organisatie die zich inzet voor de strijd tegen Kinderkanker.
